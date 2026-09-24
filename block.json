@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "acf/navbar",
+  "title": "Navbar",
+  "category": "common",
+  "keywords": ["vilare"],
+  "supports": {
+    "anchor": true,
+    "jsx": false
+  },
+  "style": "block-navbar-style",
+  "script": "block-navbar-script",
+  "acf": {
+    "mode": "preview"
+  }
+}
